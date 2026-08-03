@@ -1,0 +1,6 @@
+{
+  "name": "Vintage Newspaper Studio",
+  "description": "Un editor intuitivo per creare e personalizzare pagine di giornale d'epoca con griglie asimmetriche, font storici, caratteri calligrafici orientali, cirillico corsivo e filtri vintage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
